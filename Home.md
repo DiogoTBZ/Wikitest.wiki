@@ -46,12 +46,8 @@ In diesem Wiki zeige ich meine GitHub-Gist-Übung. Ich habe eine einfache Websei
   </body>
 </html>
 ```
-
-[Mein Gist auf GitHub öffnen](https://gist.github.com/DiogoTBZ/df8772dc576801a7304f2297d5d54a9b)
 ## Berglandschaft
 
-![Sonne über Bergen und einem See](HIER-DIE-KOPIERTE-RAW-ADRESSE-EINFÜGEN)
+![Sonne über Bergen und einem See](https://raw.githubusercontent.com/DiogoTBZ/wikitest/main/berglandschaft.svg)
 
-*Die Grafik zeigt eine orange Sonne über einer Bergkette und einem See. Sie ist frei verwendbar.*
-
-[Originaldatei im Gist](https://gist.github.com/DiogoTBZ/df8772dc576801a7304f2297d5d54a9b#file-berglandschaft-svg)
+*Die Grafik zeigt eine orange Sonne über einer Bergkette mit einem See im Vordergrund.*
